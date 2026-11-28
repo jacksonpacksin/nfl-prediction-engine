@@ -1,7 +1,7 @@
 {
   "status": "INSUFFICIENT_PROSPECTIVE_DATA",
   "known_outcomes": 31,
-  "unknown_outcomes": 113,
+  "unknown_outcomes": 111,
   "bins": [
     {
       "band": "LOW",
@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-11-28T04:46:52.236044+00:00",
-  "frozen_player_games": 252,
-  "newly_frozen": 0,
+  "generated_utc": "2026-11-28T18:59:57.025805+00:00",
+  "frozen_player_games": 300,
+  "newly_frozen": 48,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
@@ -1979,8 +1979,8 @@
       "score": 0,
       "label": "INSUFFICIENT_EVIDENCE",
       "evidence_coverage_weight": 45,
-      "outcome": null,
-      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
       "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
     },
     {
@@ -2001,8 +2001,8 @@
       "score": 45,
       "label": "INSUFFICIENT_EVIDENCE",
       "evidence_coverage_weight": 45,
-      "outcome": null,
-      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
       "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
     }
   ]
