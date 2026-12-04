@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-03T13:34:50.547042+00:00",
+  "generated_utc": "2026-12-04T09:13:25.006036+00:00",
   "status": "HEURISTIC_UNCALIBRATED_NOT_STARTER_CONFIRMATION",
   "scored_player_games": 337,
   "records": [
@@ -8467,7 +8467,7 @@
       "player_id": "00-0036212",
       "player": "Tua Tagovailoa",
       "team": "ATL",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -8478,7 +8478,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8500,7 +8500,7 @@
       "player_id": "00-0033662",
       "player": "Cooper Rush",
       "team": "ATL",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -8511,7 +8511,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8533,7 +8533,7 @@
       "player_id": "00-0039917",
       "player": "Michael Penix Jr.",
       "team": "ATL",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -8544,7 +8544,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8568,7 +8568,7 @@
       "player_id": "00-0033106",
       "player": "Jared Goff",
       "team": "DET",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -8579,7 +8579,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8603,7 +8603,7 @@
       "player_id": "00-0033949",
       "player": "Joshua Dobbs",
       "team": "DET",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -8637,7 +8637,7 @@
       "player_id": "00-0028986",
       "player": "Case Keenum",
       "team": "CHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8669,7 +8669,7 @@
       "player_id": "00-0038416",
       "player": "Tyson Bagent",
       "team": "CHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 8,
       "score_out_of": 100,
@@ -8680,7 +8680,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8702,7 +8702,7 @@
       "player_id": "00-0039918",
       "player": "Caleb Williams",
       "team": "CHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -8713,7 +8713,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8737,7 +8737,7 @@
       "player_id": "00-0036971",
       "player": "Trevor Lawrence",
       "team": "JAX",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -8771,7 +8771,7 @@
       "player_id": "00-0033936",
       "player": "C.J. Beathard",
       "team": "JAX",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8803,7 +8803,7 @@
       "player_id": "00-0033319",
       "player": "Nick Mullens",
       "team": "JAX",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8835,7 +8835,7 @@
       "player_id": "00-0032436",
       "player": "Jeff Driskel",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8867,7 +8867,7 @@
       "player_id": "00-0038108",
       "player": "Bailey Zappe",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8899,7 +8899,7 @@
       "player_id": "00-0033275",
       "player": "PJ Walker",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8931,7 +8931,7 @@
       "player_id": "00-0033537",
       "player": "Deshaun Watson",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 53,
       "score_out_of": 100,
@@ -8942,7 +8942,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -8966,7 +8966,7 @@
       "player_id": "00-0038583",
       "player": "Dorian Thompson-Robinson",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -8998,7 +8998,7 @@
       "player_id": "00-0040704",
       "player": "Dillon Gabriel",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -9009,7 +9009,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9031,7 +9031,7 @@
       "player_id": "00-0040668",
       "player": "Shedeur Sanders",
       "team": "CLE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 15,
       "score_out_of": 100,
@@ -9065,7 +9065,7 @@
       "player_id": "00-0026158",
       "player": "Joe Flacco",
       "team": "CIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9097,7 +9097,7 @@
       "player_id": "00-0036442",
       "player": "Joe Burrow",
       "team": "CIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 53,
       "score_out_of": 100,
@@ -9108,7 +9108,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9132,7 +9132,7 @@
       "player_id": "00-0034955",
       "player": "Brett Rypien",
       "team": "CIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9164,7 +9164,7 @@
       "player_id": "00-0035100",
       "player": "Jake Browning",
       "team": "CIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9196,7 +9196,7 @@
       "player_id": "00-0031280",
       "player": "Derek Carr",
       "team": "NO",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9228,7 +9228,7 @@
       "player_id": "00-0038998",
       "player": "Jake Haener",
       "team": "NO",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9260,7 +9260,7 @@
       "player_id": "00-0039376",
       "player": "Spencer Rattler",
       "team": "NO",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -9271,7 +9271,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9295,7 +9295,7 @@
       "player_id": "00-0040743",
       "player": "Tyler Shough",
       "team": "NO",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -9306,7 +9306,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9330,7 +9330,7 @@
       "player_id": "00-0036264",
       "player": "Jordan Love",
       "team": "GB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -9341,7 +9341,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9365,7 +9365,7 @@
       "player_id": "00-0028118",
       "player": "Tyrod Taylor",
       "team": "GB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -9399,7 +9399,7 @@
       "player_id": "00-0038582",
       "player": "Clayton Tune",
       "team": "GB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9431,7 +9431,7 @@
       "player_id": "00-0031503",
       "player": "Jameis Winston",
       "team": "NYG",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -9442,7 +9442,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9466,7 +9466,7 @@
       "player_id": "00-0029263",
       "player": "Russell Wilson",
       "team": "NYG",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9498,7 +9498,7 @@
       "player_id": "00-0034177",
       "player": "Tim Boyle",
       "team": "NYG",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9530,7 +9530,7 @@
       "player_id": "00-0039923",
       "player": "J.J. McCarthy",
       "team": "NYG",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -9541,7 +9541,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9565,7 +9565,7 @@
       "player_id": "00-0040691",
       "player": "Jaxson Dart",
       "team": "NYG",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -9576,7 +9576,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9598,7 +9598,7 @@
       "player_id": "00-0036972",
       "player": "Mac Jones",
       "team": "SF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 23,
       "score_out_of": 100,
@@ -9609,7 +9609,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9633,7 +9633,7 @@
       "player_id": "00-0037834",
       "player": "Brock Purdy",
       "team": "SF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -9644,7 +9644,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9668,7 +9668,7 @@
       "player_id": "00-0034855",
       "player": "Baker Mayfield",
       "team": "TB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 46,
       "score_out_of": 100,
@@ -9679,7 +9679,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9703,7 +9703,7 @@
       "player_id": "00-0019596",
       "player": "Tom Brady",
       "team": "TB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9735,7 +9735,7 @@
       "player_id": "00-0031237",
       "player": "Teddy Bridgewater",
       "team": "TB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9767,7 +9767,7 @@
       "player_id": "00-0036928",
       "player": "Kyle Trask",
       "team": "TB",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9799,7 +9799,7 @@
       "player_id": "00-0036355",
       "player": "Justin Herbert",
       "team": "LAC",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -9810,7 +9810,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9834,7 +9834,7 @@
       "player_id": "00-0037012",
       "player": "Trey Lance",
       "team": "LAC",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 8,
       "score_out_of": 100,
@@ -9845,7 +9845,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -9867,7 +9867,7 @@
       "player_id": "00-0031800",
       "player": "Taylor Heinicke",
       "team": "LAC",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9899,7 +9899,7 @@
       "player_id": "00-0029701",
       "player": "Ryan Tannehill",
       "team": "TEN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9931,7 +9931,7 @@
       "player_id": "00-0039152",
       "player": "Will Levis",
       "team": "TEN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -9963,7 +9963,7 @@
       "player_id": "00-0040676",
       "player": "Cam Ward",
       "team": "TEN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -9997,7 +9997,7 @@
       "player_id": "00-0032268",
       "player": "Marcus Mariota",
       "team": "WAS",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -10008,7 +10008,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10032,7 +10032,7 @@
       "player_id": "00-0039910",
       "player": "Jayden Daniels",
       "team": "WAS",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T18:00:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10043,7 +10043,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10067,7 +10067,7 @@
       "player_id": "00-0035289",
       "player": "Gardner Minshew",
       "team": "ARI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10101,7 +10101,7 @@
       "player_id": "00-0026300",
       "player": "Josh Johnson",
       "team": "ARI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10135,7 +10135,7 @@
       "player_id": "00-0036389",
       "player": "Jalen Hurts",
       "team": "PHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 12,
       "score_out_of": 100,
@@ -10146,7 +10146,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10168,7 +10168,7 @@
       "player_id": "00-0027973",
       "player": "Andy Dalton",
       "team": "PHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10200,7 +10200,7 @@
       "player_id": "00-0038400",
       "player": "Tanner McKee",
       "team": "PHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 53,
       "score_out_of": 100,
@@ -10211,7 +10211,7 @@
           "points": 8,
           "maximum": 20,
           "status": "questionable",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10235,7 +10235,7 @@
       "player_id": "00-0039398",
       "player": "Joe Milton III",
       "team": "PHI",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10269,7 +10269,7 @@
       "player_id": "00-0035264",
       "player": "Jarrett Stidham",
       "team": "DEN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10301,7 +10301,7 @@
       "player_id": "00-0039732",
       "player": "Bo Nix",
       "team": "DEN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10335,7 +10335,7 @@
       "player_id": "00-0038128",
       "player": "Malik Willis",
       "team": "MIA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -10346,7 +10346,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10370,7 +10370,7 @@
       "player_id": "00-0037013",
       "player": "Zach Wilson",
       "team": "MIA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10402,7 +10402,7 @@
       "player_id": "00-0037327",
       "player": "Skylar Thompson",
       "team": "MIA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:05:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10434,7 +10434,7 @@
       "player_id": "00-0029604",
       "player": "Kirk Cousins",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10468,7 +10468,7 @@
       "player_id": "00-0032950",
       "player": "Carson Wentz",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 34,
       "score_out_of": 100,
@@ -10479,7 +10479,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10503,7 +10503,7 @@
       "player_id": "00-0035228",
       "player": "Kyler Murray",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10514,7 +10514,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10538,7 +10538,7 @@
       "player_id": "00-0040494",
       "player": "Max Brosmer",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -10572,7 +10572,7 @@
       "player_id": "00-0038102",
       "player": "Kenny Pickett",
       "team": "CAR",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -10606,7 +10606,7 @@
       "player_id": "00-0039150",
       "player": "Bryce Young",
       "team": "CAR",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -10617,7 +10617,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10641,7 +10641,7 @@
       "player_id": "00-0038476",
       "player": "Tommy DeVito",
       "team": "NE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 30,
       "score_out_of": 100,
@@ -10675,18 +10675,18 @@
       "player_id": "00-0039851",
       "player": "Drake Maye",
       "team": "NE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
-      "score": 46,
+      "score": 42,
       "score_out_of": 100,
       "evidence_coverage_weight": 65,
-      "label": "MIXED_INDICATORS",
+      "label": "WEAK_INDICATORS",
       "factors": {
         "injury": {
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10694,10 +10694,10 @@
           "reason": "No fresh as-of projected depth chart"
         },
         "recent_activity": {
-          "points": 34,
+          "points": 30,
           "maximum": 45,
-          "games_considered": 4,
-          "games_with_15_plus_attempts": 3,
+          "games_considered": 3,
+          "games_with_15_plus_attempts": 2,
           "note": "Pass attempts are a workload proxy, not official starts"
         }
       },
@@ -10710,7 +10710,7 @@
       "player_id": "00-0034857",
       "player": "Josh Allen",
       "team": "BUF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10744,7 +10744,7 @@
       "player_id": "00-0033869",
       "player": "Mitchell Trubisky",
       "team": "BUF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10776,7 +10776,7 @@
       "player_id": "00-0034401",
       "player": "Mike White",
       "team": "BUF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -10808,7 +10808,7 @@
       "player_id": "00-0034577",
       "player": "Kyle Allen",
       "team": "BUF",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-06T21:25:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -10842,7 +10842,7 @@
       "player_id": "00-0023459",
       "player": "Aaron Rodgers",
       "team": "PIT",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -10853,7 +10853,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10877,7 +10877,7 @@
       "player_id": "00-0034771",
       "player": "Mason Rudolph",
       "team": "PIT",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
       "score": 22,
       "score_out_of": 100,
@@ -10911,7 +10911,7 @@
       "player_id": "00-0036898",
       "player": "Davis Mills",
       "team": "HOU",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
       "score": 0,
       "score_out_of": 100,
@@ -10945,7 +10945,7 @@
       "player_id": "00-0039163",
       "player": "C.J. Stroud",
       "team": "HOU",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-07T01:20:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -10956,7 +10956,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -10980,7 +10980,7 @@
       "player_id": "00-0034869",
       "player": "Sam Darnold",
       "team": "SEA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -10991,7 +10991,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11015,7 +11015,7 @@
       "player_id": "00-0037077",
       "player": "Sam Howell",
       "team": "SEA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "score": null,
       "score_out_of": 100,
@@ -11047,7 +11047,7 @@
       "player_id": "00-0035704",
       "player": "Drew Lock",
       "team": "SEA",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -11058,7 +11058,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11082,7 +11082,7 @@
       "player_id": "00-0033077",
       "player": "Dak Prescott",
       "team": "DAL",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "score": 57,
       "score_out_of": 100,
@@ -11093,7 +11093,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11117,7 +11117,7 @@
       "player_id": "00-0038476",
       "player": "Tommy DeVito",
       "team": "NE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
       "score": 30,
       "score_out_of": 100,
@@ -11151,18 +11151,18 @@
       "player_id": "00-0039851",
       "player": "Drake Maye",
       "team": "NE",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
-      "score": 46,
+      "score": 42,
       "score_out_of": 100,
       "evidence_coverage_weight": 65,
-      "label": "MIXED_INDICATORS",
+      "label": "WEAK_INDICATORS",
       "factors": {
         "injury": {
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11170,10 +11170,10 @@
           "reason": "No fresh as-of projected depth chart"
         },
         "recent_activity": {
-          "points": 34,
+          "points": 30,
           "maximum": 45,
-          "games_considered": 4,
-          "games_with_15_plus_attempts": 3,
+          "games_considered": 3,
+          "games_with_15_plus_attempts": 2,
           "note": "Pass attempts are a workload proxy, not official starts"
         }
       },
@@ -11186,7 +11186,7 @@
       "player_id": "00-0029604",
       "player": "Kirk Cousins",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -11220,7 +11220,7 @@
       "player_id": "00-0032950",
       "player": "Carson Wentz",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
       "score": 34,
       "score_out_of": 100,
@@ -11231,7 +11231,7 @@
           "points": 12,
           "maximum": 20,
           "status": null,
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11255,7 +11255,7 @@
       "player_id": "00-0035228",
       "player": "Kyler Murray",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
       "score": 45,
       "score_out_of": 100,
@@ -11266,7 +11266,7 @@
           "points": 0,
           "maximum": 20,
           "status": "out",
-          "captured_utc": "2026-12-03T13:34:15.019515+00:00"
+          "captured_utc": "2026-12-04T09:12:35.984544+00:00"
         },
         "depth_chart": {
           "points": null,
@@ -11290,7 +11290,7 @@
       "player_id": "00-0040494",
       "player": "Max Brosmer",
       "team": "MIN",
-      "forecast_created_utc": "2026-12-03T13:34:28.951751+00:00",
+      "forecast_created_utc": "2026-12-04T09:12:51.378075+00:00",
       "kickoff_utc": "2026-12-11T01:15:00+00:00",
       "score": 0,
       "score_out_of": 100,

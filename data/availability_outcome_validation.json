@@ -1,7 +1,7 @@
 {
   "status": "INSUFFICIENT_PROSPECTIVE_DATA",
-  "known_outcomes": 44,
-  "unknown_outcomes": 156,
+  "known_outcomes": 46,
+  "unknown_outcomes": 158,
   "bins": [
     {
       "band": "LOW",
@@ -10,7 +10,7 @@
     },
     {
       "band": "MID",
-      "n": 38,
+      "n": 40,
       "passing_activity_rate": 1.0
     },
     {
@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-03T13:34:50.867731+00:00",
+  "generated_utc": "2026-12-04T09:13:25.473922+00:00",
   "frozen_player_games": 337,
-  "newly_frozen": 6,
+  "newly_frozen": 0,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
@@ -2751,6 +2751,50 @@
       "evidence_coverage_weight": 65,
       "outcome": 1,
       "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "player_id": "00-0026498",
+      "forecast_created_utc": "2026-11-26T05:09:28.170723+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "player_id": "00-0031345",
+      "forecast_created_utc": "2026-11-26T05:09:28.170723+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "player_id": "00-0033873",
+      "forecast_created_utc": "2026-11-26T05:09:28.170723+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_KC_LA",
+      "player_id": "00-0036945",
+      "forecast_created_utc": "2026-11-26T05:09:28.170723+00:00",
+      "score": 12,
+      "label": "WEAK_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
       "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
     }
   ]
