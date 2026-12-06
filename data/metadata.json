@@ -1,6 +1,6 @@
 {
-  "retrieved_utc": "2026-12-05T19:21:27.488812+00:00",
-  "cutoff_exclusive": "2026-12-05",
+  "retrieved_utc": "2026-12-06T04:00:01.587250+00:00",
+  "cutoff_exclusive": "2026-12-06",
   "source": "https://github.com/nflverse/nflverse-data/releases",
   "season_rows": [
     {
