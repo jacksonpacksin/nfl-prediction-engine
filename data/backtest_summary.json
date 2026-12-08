@@ -1,9 +1,9 @@
 {
   "status": "evaluated",
-  "predictions": 11980,
-  "unique_player_games": 2396,
-  "brier": 0.188046,
-  "log_loss": 0.558006,
+  "predictions": 11995,
+  "unique_player_games": 2399,
+  "brier": 0.188086,
+  "log_loss": 0.55811,
   "model": "Prespecified shrinkage normal baseline; not calibrated",
   "caveat": "Historical box-score outcomes are not proof of a market edge. Multiple thresholds per game are correlated."
 }
