@@ -1,7 +1,7 @@
 {
   "status": "INSUFFICIENT_PROSPECTIVE_DATA",
   "known_outcomes": 57,
-  "unknown_outcomes": 204,
+  "unknown_outcomes": 206,
   "bins": [
     {
       "band": "LOW",
@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-07T04:20:36.907197+00:00",
+  "generated_utc": "2026-12-08T00:36:06.047447+00:00",
   "frozen_player_games": 422,
-  "newly_frozen": 6,
+  "newly_frozen": 0,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
@@ -3576,6 +3576,50 @@
       "evidence_coverage_weight": 45,
       "outcome": null,
       "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "player_id": "00-0023459",
+      "forecast_created_utc": "2026-11-29T03:47:21.830383+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "player_id": "00-0034771",
+      "forecast_created_utc": "2026-11-29T03:47:21.830383+00:00",
+      "score": 22,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "player_id": "00-0036898",
+      "forecast_created_utc": "2026-11-29T03:47:21.830383+00:00",
+      "score": 0,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_13_HOU_PIT",
+      "player_id": "00-0039163",
+      "forecast_created_utc": "2026-11-29T03:47:21.830383+00:00",
+      "score": 45,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
       "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
     }
   ]
