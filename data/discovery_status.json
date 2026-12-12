@@ -1,1 +1,8 @@
-{"captured_utc": "2026-12-11T04:29:01.569077+00:00", "status": "ERROR", "error": "HTTP Error 429: Too Many Requests"}
+{
+  "captured_utc": "2026-12-12T04:18:44.681620+00:00",
+  "markets_scanned": 3000,
+  "candidates": 0,
+  "possibly_truncated": true,
+  "status": "CANDIDATES_ONLY",
+  "note": "No automatic contract-to-player matching or verified settlement rules. Screen may miss markets outside page cap."
+}
