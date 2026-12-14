@@ -1,6 +1,6 @@
 {
-  "retrieved_utc": "2026-12-13T03:00:10.667468+00:00",
-  "cutoff_exclusive": "2026-12-13",
+  "retrieved_utc": "2026-12-14T02:31:49.787091+00:00",
+  "cutoff_exclusive": "2026-12-14",
   "source": "https://github.com/nflverse/nflverse-data/releases",
   "season_rows": [
     {
@@ -21,9 +21,9 @@
     },
     {
       "season": 2026,
-      "rows": 458
+      "rows": 486
     }
   ],
-  "total_rows": 3082,
+  "total_rows": 3110,
   "notes": "Source-reported statistics, not independently audited. Current UTC day excluded."
 }
