@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-17T17:16:00.995890+00:00",
-  "frozen_player_games": 520,
-  "newly_frozen": 0,
+  "generated_utc": "2026-12-17T21:22:51.139199+00:00",
+  "frozen_player_games": 526,
+  "newly_frozen": 6,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
