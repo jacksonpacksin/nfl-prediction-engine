@@ -54,188 +54,188 @@
   "selected_model": "shrink_normal",
   "holdout_model_scores": {
     "shrink_normal": {
-      "n": 2290,
-      "brier": 0.189732,
-      "log_loss": 0.560688,
-      "mean_probability": 0.3458,
-      "observed_rate": 0.3581,
-      "ece_10_bins": 0.02733
+      "n": 2305,
+      "brier": 0.190251,
+      "log_loss": 0.56202,
+      "mean_probability": 0.3457,
+      "observed_rate": 0.3597,
+      "ece_10_bins": 0.028975
     },
     "rolling_normal": {
-      "n": 2290,
-      "brier": 0.192059,
-      "log_loss": 0.570748,
-      "mean_probability": 0.3465,
-      "observed_rate": 0.3581,
-      "ece_10_bins": 0.031458
+      "n": 2305,
+      "brier": 0.192436,
+      "log_loss": 0.57177,
+      "mean_probability": 0.3463,
+      "observed_rate": 0.3597,
+      "ece_10_bins": 0.032752
     },
     "empirical": {
-      "n": 2290,
-      "brier": 0.196653,
-      "log_loss": 0.578234,
-      "mean_probability": 0.3706,
-      "observed_rate": 0.3581,
-      "ece_10_bins": 0.025724
+      "n": 2305,
+      "brier": 0.197104,
+      "log_loss": 0.579462,
+      "mean_probability": 0.3704,
+      "observed_rate": 0.3597,
+      "ece_10_bins": 0.026362
     },
     "league_prior": {
-      "n": 2290,
-      "brier": 0.208717,
-      "log_loss": 0.604882,
+      "n": 2305,
+      "brier": 0.209394,
+      "log_loss": 0.606433,
       "mean_probability": 0.3189,
-      "observed_rate": 0.3581,
-      "ece_10_bins": 0.039227
+      "observed_rate": 0.3597,
+      "ece_10_bins": 0.040785
     }
   },
   "holdout_selected_raw": {
-    "n": 2290,
-    "brier": 0.189732,
-    "log_loss": 0.560688,
-    "mean_probability": 0.3458,
-    "observed_rate": 0.3581,
-    "ece_10_bins": 0.02733
+    "n": 2305,
+    "brier": 0.190251,
+    "log_loss": 0.56202,
+    "mean_probability": 0.3457,
+    "observed_rate": 0.3597,
+    "ece_10_bins": 0.028975
   },
   "holdout_selected_calibrated": {
-    "n": 2290,
-    "brier": 0.192796,
-    "log_loss": 0.594952,
-    "mean_probability": 0.3183,
-    "observed_rate": 0.3581,
-    "ece_10_bins": 0.047612
+    "n": 2305,
+    "brier": 0.193347,
+    "log_loss": 0.596152,
+    "mean_probability": 0.3181,
+    "observed_rate": 0.3597,
+    "ece_10_bins": 0.049314
   },
   "holdout_by_threshold": {
     "199.5": {
       "raw": {
-        "n": 458,
-        "brier": 0.21673,
-        "log_loss": 0.623626,
-        "mean_probability": 0.5714,
-        "observed_rate": 0.5786,
-        "ece_10_bins": 0.060059
+        "n": 461,
+        "brier": 0.216208,
+        "log_loss": 0.622476,
+        "mean_probability": 0.5713,
+        "observed_rate": 0.5792,
+        "ece_10_bins": 0.059492
       },
       "calibrated": {
-        "n": 458,
-        "brier": 0.219299,
-        "log_loss": 0.642803,
-        "mean_probability": 0.5272,
-        "observed_rate": 0.5786,
-        "ece_10_bins": 0.055806
+        "n": 461,
+        "brier": 0.218648,
+        "log_loss": 0.641338,
+        "mean_probability": 0.527,
+        "observed_rate": 0.5792,
+        "ece_10_bins": 0.056497
       }
     },
     "224.5": {
       "raw": {
-        "n": 458,
-        "brier": 0.225611,
-        "log_loss": 0.640436,
-        "mean_probability": 0.4504,
-        "observed_rate": 0.4629,
-        "ece_10_bins": 0.037019
+        "n": 461,
+        "brier": 0.225536,
+        "log_loss": 0.640291,
+        "mean_probability": 0.4503,
+        "observed_rate": 0.4642,
+        "ece_10_bins": 0.036738
       },
       "calibrated": {
-        "n": 458,
-        "brier": 0.230406,
-        "log_loss": 0.695603,
-        "mean_probability": 0.4237,
-        "observed_rate": 0.4629,
-        "ece_10_bins": 0.052291
+        "n": 461,
+        "brier": 0.230553,
+        "log_loss": 0.695689,
+        "mean_probability": 0.4234,
+        "observed_rate": 0.4642,
+        "ece_10_bins": 0.053819
       }
     },
     "249.5": {
       "raw": {
-        "n": 458,
-        "brier": 0.208893,
-        "log_loss": 0.604796,
-        "mean_probability": 0.332,
-        "observed_rate": 0.3515,
-        "ece_10_bins": 0.054417
+        "n": 461,
+        "brier": 0.20964,
+        "log_loss": 0.606586,
+        "mean_probability": 0.3318,
+        "observed_rate": 0.3536,
+        "ece_10_bins": 0.057451
       },
       "calibrated": {
-        "n": 458,
-        "brier": 0.213756,
-        "log_loss": 0.689781,
-        "mean_probability": 0.3292,
-        "observed_rate": 0.3515,
-        "ece_10_bins": 0.044116
+        "n": 461,
+        "brier": 0.214525,
+        "log_loss": 0.691101,
+        "mean_probability": 0.3289,
+        "observed_rate": 0.3536,
+        "ece_10_bins": 0.046376
       }
     },
     "274.5": {
       "raw": {
-        "n": 458,
-        "brier": 0.170849,
-        "log_loss": 0.518096,
-        "mean_probability": 0.2284,
-        "observed_rate": 0.2424,
-        "ece_10_bins": 0.035814
+        "n": 461,
+        "brier": 0.172607,
+        "log_loss": 0.522816,
+        "mean_probability": 0.2282,
+        "observed_rate": 0.2451,
+        "ece_10_bins": 0.039443
       },
       "calibrated": {
-        "n": 458,
-        "brier": 0.172648,
-        "log_loss": 0.522822,
-        "mean_probability": 0.2021,
-        "observed_rate": 0.2424,
-        "ece_10_bins": 0.043421
+        "n": 461,
+        "brier": 0.174394,
+        "log_loss": 0.527278,
+        "mean_probability": 0.202,
+        "observed_rate": 0.2451,
+        "ece_10_bins": 0.043102
       }
     },
     "299.5": {
       "raw": {
-        "n": 458,
-        "brier": 0.126576,
-        "log_loss": 0.416485,
-        "mean_probability": 0.147,
-        "observed_rate": 0.155,
-        "ece_10_bins": 0.033035
+        "n": 461,
+        "brier": 0.127263,
+        "log_loss": 0.417929,
+        "mean_probability": 0.1469,
+        "observed_rate": 0.1562,
+        "ece_10_bins": 0.0342
       },
       "calibrated": {
-        "n": 458,
-        "brier": 0.12787,
-        "log_loss": 0.423753,
+        "n": 461,
+        "brier": 0.128614,
+        "log_loss": 0.425355,
         "mean_probability": 0.1094,
-        "observed_rate": 0.155,
-        "ece_10_bins": 0.045633
+        "observed_rate": 0.1562,
+        "ece_10_bins": 0.046803
       }
     }
   },
   "holdout_reliability_raw": [
     {
       "bin": 0,
-      "n": 254,
-      "mean_pred": 0.05689,
-      "observed": 0.08661
+      "n": 256,
+      "mean_pred": 0.05695,
+      "observed": 0.08984
     },
     {
       "bin": 1,
-      "n": 411,
-      "mean_pred": 0.15037,
-      "observed": 0.16788
+      "n": 415,
+      "mean_pred": 0.15063,
+      "observed": 0.17108
     },
     {
       "bin": 2,
-      "n": 408,
+      "n": 409,
       "mean_pred": 0.24977,
-      "observed": 0.23529
+      "observed": 0.23472
     },
     {
       "bin": 3,
-      "n": 371,
-      "mean_pred": 0.3504,
-      "observed": 0.36388
+      "n": 375,
+      "mean_pred": 0.35023,
+      "observed": 0.36533
     },
     {
       "bin": 4,
-      "n": 284,
-      "mean_pred": 0.4513,
-      "observed": 0.47887
+      "n": 285,
+      "mean_pred": 0.45144,
+      "observed": 0.4807
     },
     {
       "bin": 5,
-      "n": 245,
-      "mean_pred": 0.54992,
-      "observed": 0.57959
+      "n": 246,
+      "mean_pred": 0.54978,
+      "observed": 0.5813
     },
     {
       "bin": 6,
-      "n": 178,
-      "mean_pred": 0.64904,
-      "observed": 0.70787
+      "n": 179,
+      "mean_pred": 0.64913,
+      "observed": 0.7095
     },
     {
       "bin": 7,
@@ -245,9 +245,9 @@
     },
     {
       "bin": 8,
-      "n": 23,
-      "mean_pred": 0.83643,
-      "observed": 0.56522
+      "n": 24,
+      "mean_pred": 0.83529,
+      "observed": 0.58333
     },
     {
       "bin": 9,
@@ -259,21 +259,21 @@
   "holdout_reliability_calibrated": [
     {
       "bin": 0,
-      "n": 257,
-      "mean_pred": 0.04818,
-      "observed": 0.08949
+      "n": 258,
+      "mean_pred": 0.04807,
+      "observed": 0.08915
     },
     {
       "bin": 1,
-      "n": 650,
-      "mean_pred": 0.15335,
-      "observed": 0.18462
+      "n": 656,
+      "mean_pred": 0.15339,
+      "observed": 0.1875
     },
     {
       "bin": 2,
-      "n": 427,
-      "mean_pred": 0.26612,
-      "observed": 0.3185
+      "n": 431,
+      "mean_pred": 0.26613,
+      "observed": 0.32019
     },
     {
       "bin": 3,
@@ -283,21 +283,21 @@
     },
     {
       "bin": 4,
-      "n": 345,
+      "n": 346,
       "mean_pred": 0.45155,
-      "observed": 0.51304
+      "observed": 0.51445
     },
     {
       "bin": 5,
-      "n": 152,
-      "mean_pred": 0.54738,
-      "observed": 0.60526
+      "n": 153,
+      "mean_pred": 0.54744,
+      "observed": 0.60784
     },
     {
       "bin": 6,
-      "n": 282,
-      "mean_pred": 0.66453,
-      "observed": 0.69504
+      "n": 284,
+      "mean_pred": 0.6645,
+      "observed": 0.69718
     },
     {
       "bin": 7,
@@ -319,5 +319,5 @@
     }
   ],
   "validation_n_player_games": 584,
-  "holdout_n_player_games": 458
+  "holdout_n_player_games": 461
 }
