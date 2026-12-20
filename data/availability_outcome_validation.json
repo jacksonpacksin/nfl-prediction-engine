@@ -1,16 +1,16 @@
 {
   "status": "INSUFFICIENT_PROSPECTIVE_DATA",
-  "known_outcomes": 82,
-  "unknown_outcomes": 269,
+  "known_outcomes": 86,
+  "unknown_outcomes": 276,
   "bins": [
     {
       "band": "LOW",
-      "n": 11,
-      "passing_activity_rate": 0.9091
+      "n": 12,
+      "passing_activity_rate": 0.9167
     },
     {
       "band": "MID",
-      "n": 71,
+      "n": 74,
       "passing_activity_rate": 1.0
     },
     {
@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-20T02:00:26.988966+00:00",
+  "generated_utc": "2026-12-20T16:13:37.720552+00:00",
   "frozen_player_games": 601,
-  "newly_frozen": 14,
+  "newly_frozen": 0,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
@@ -4715,6 +4715,138 @@
       "game_id": "2026_15_SF_LAC",
       "player_id": "00-0037834",
       "forecast_created_utc": "2026-12-10T01:34:40.662776+00:00",
+      "score": 45,
+      "label": "HIGH_RISK_INJURY_FLAG",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0036389",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 12,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 20,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0038400",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 53,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0039398",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0034869",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 30,
+      "label": "HIGH_RISK_INJURY_FLAG",
+      "evidence_coverage_weight": 65,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_SEA_PHI",
+      "player_id": "00-0035704",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034857",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 45,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": 1,
+      "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0033869",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034401",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0034577",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 0,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0028986",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0038416",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
+      "score": 8,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 20,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_15_CHI_BUF",
+      "player_id": "00-0039918",
+      "forecast_created_utc": "2026-12-12T04:18:56.093777+00:00",
       "score": 45,
       "label": "HIGH_RISK_INJURY_FLAG",
       "evidence_coverage_weight": 65,
