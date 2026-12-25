@@ -21,7 +21,7 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-24T17:49:40.046928+00:00",
+  "generated_utc": "2026-12-25T03:14:08.805547+00:00",
   "frozen_player_games": 617,
   "newly_frozen": 0,
   "records": [
