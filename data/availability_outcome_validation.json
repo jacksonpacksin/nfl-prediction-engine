@@ -1,7 +1,7 @@
 {
   "status": "INSUFFICIENT_PROSPECTIVE_DATA",
   "known_outcomes": 107,
-  "unknown_outcomes": 327,
+  "unknown_outcomes": 339,
   "bins": [
     {
       "band": "LOW",
@@ -21,9 +21,9 @@
   ],
   "monotonic_observed_rates": null,
   "warning": "Passing activity is not confirmed starting status. Missing player rows are UNKNOWN. Selection bias and score calibration remain untested.",
-  "generated_utc": "2026-12-25T17:52:06.733046+00:00",
-  "frozen_player_games": 617,
-  "newly_frozen": 0,
+  "generated_utc": "2026-12-26T03:08:02.701325+00:00",
+  "frozen_player_games": 628,
+  "newly_frozen": 11,
   "records": [
     {
       "game_id": "2026_10_WAS_NYG",
@@ -5743,6 +5743,138 @@
       "evidence_coverage_weight": 65,
       "outcome": 1,
       "outcome_status": "OBSERVED_PASS_ATTEMPT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0028986",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0038416",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": 8,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 20,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0039918",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": 45,
+      "label": "HIGH_RISK_INJURY_FLAG",
+      "evidence_coverage_weight": 65,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0036264",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": 57,
+      "label": "MIXED_INDICATORS",
+      "evidence_coverage_weight": 65,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0028118",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": 0,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_GB_CHI",
+      "player_id": "00-0038582",
+      "forecast_created_utc": "2026-12-17T21:21:31.464741+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0035264",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": 0,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0039732",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": 45,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0034857",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": 45,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0033869",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0034401",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": null,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 0,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
+      "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
+    },
+    {
+      "game_id": "2026_16_BUF_DEN",
+      "player_id": "00-0034577",
+      "forecast_created_utc": "2026-12-18T02:28:47.221007+00:00",
+      "score": 0,
+      "label": "INSUFFICIENT_EVIDENCE",
+      "evidence_coverage_weight": 45,
+      "outcome": null,
+      "outcome_status": "UNKNOWN_NO_PLAYER_GAME_STAT",
       "outcome_definition": "At least one recorded NFL passing attempt; NOT official start"
     }
   ]
